@@ -1,0 +1,7 @@
+# Angular Standards for SDD
+
+- Use Angular CLI latest version
+- Follow Angular Style Guide
+- Components must be tested
+- Services must be tested
+- Separate domain logic from Angular

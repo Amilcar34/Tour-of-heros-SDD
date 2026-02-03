@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+out-tsc/
+*.tgz
+
+# Tools (portable Node.js)
+tools/
+
+# IDE and editors
+.idea/
+.project
+.classpath
+.settings/
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and cache
+*.log
+.angular/
+.cache/
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+*.pem
