@@ -1,18 +1,23 @@
-# SDD Tour of Heroes - System Specification
+# Tour of Heroes – System Specification
 
-## Feature: Heroes Management
+## Overview
+The system allows users to browse a list of heroes, select one hero, and update the selected hero’s name.
 
-### Scenario: List heroes
-Given the application starts
-When the system initializes
-Then a list of heroes is available
+## Scenario: Application startup
+Given the application starts  
+When the system initializes  
+Then a list of heroes is available to the user
 
-### Scenario: Select a hero
-Given a list of heroes
-When the user selects a hero by id
-Then the hero with that id becomes selected
+## Scenario: Hero selection
+Given a list of heroes  
+When the user selects a hero by its identifier  
+Then that hero becomes the selected hero
 
-### Scenario: Update hero name
-Given a selected hero
-When the user updates the name
-Then the hero name is updated in the system
+## Scenario: Hero update
+Given a hero is selected  
+When the user updates the hero name  
+Then the selected hero reflects the updated name
+
+## Constraints
+- The system must keep a single selected hero at a time
+- Hero identifiers are unique

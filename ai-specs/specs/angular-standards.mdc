@@ -1,7 +1,20 @@
-# Angular Standards for SDD
+# Angular Development Standards (SDD)
 
-- Use Angular CLI latest version
+## General
+- Use latest stable Angular version
+- Use Angular CLI
 - Follow Angular Style Guide
-- Components must be tested
-- Services must be tested
-- Separate domain logic from Angular
+
+## Architecture
+- Components must be presentational when possible
+- Business logic must be isolated in services or facades
+- No domain logic inside templates
+
+## Testing
+- Use Jasmine and Karma
+- Services must have unit tests
+- Components must have unit tests
+
+## Structure
+- Use feature-based folder structure
+- Use clear naming conventions

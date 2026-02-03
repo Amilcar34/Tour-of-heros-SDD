@@ -1,0 +1,21 @@
+<div *ngIf="hero" class="hero-detail">
+  <h2>Hero Details</h2>
+  <div class="hero-info">
+    <div class="field">
+      <label>ID:</label>
+      <span>{{hero!.id}}</span>
+    </div>
+    <div class="field">
+      <label for="hero-name">Name:</label>
+      <input 
+        id="hero-name"
+        type="text" 
+        [value]="hero!.name" 
+        (input)="onNameChange($any($event.target).value)"
+        placeholder="Hero name">
+    </div>
+  </div>
+</div>
+<div *ngIf="!hero" class="no-hero-selected">
+  <p>Please select a hero from the list to view details.</p>
+</div>

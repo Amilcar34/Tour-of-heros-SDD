@@ -1,18 +1,23 @@
-# Domain Specification - Tour of Heroes
+# Domain Specification – Tour of Heroes
 
-## Entities
-
-Hero:
+## Entity: Hero
 - id: number
 - name: string
 
-## Contracts
+## Use Cases
 
-GET /heroes
-- Returns a list of Hero
+### List Heroes
+Input: none  
+Output: Hero[]
 
-GET /heroes/{id}
-- Returns a Hero by id
+### Select Hero
+Input: heroId (number)  
+Output: selected Hero
 
-PATCH /heroes/{id}
-- Updates name of a hero
+### Update Hero Name
+Input: heroId (number), name (string)  
+Output: updated Hero
+
+## Rules
+- Selecting a hero replaces the previously selected hero
+- Updating a hero name affects only the selected hero

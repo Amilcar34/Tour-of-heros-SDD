@@ -1,0 +1,42 @@
+.heroes-list {
+  padding: 20px;
+  
+  h2 {
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .heroes {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    
+    .hero-item {
+      padding: 10px 15px;
+      margin-bottom: 5px;
+      background-color: #f8f9fa;
+      border: 1px solid #dee2e6;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      
+      &:hover {
+        background-color: #e9ecef;
+        transform: translateY(-1px);
+      }
+      
+      .badge {
+        display: inline-block;
+        min-width: 20px;
+        padding: 3px 7px;
+        font-size: 12px;
+        font-weight: bold;
+        color: #fff;
+        background-color: #007bff;
+        border-radius: 10px;
+        text-align: center;
+        margin-right: 10px;
+      }
+    }
+  }
+}

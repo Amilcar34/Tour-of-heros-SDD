@@ -1,9 +1,16 @@
-# UI Specification - Tour of Heroes
+# UI Specification – Tour of Heroes
 
-## List view
-- Should show a list of hero names
-- Each item is clickable to select that hero
+## Heroes List View
+- Displays a list of hero names
+- Each hero is selectable
+- Selecting a hero highlights it
 
-## Detail view
-- Should show selected hero name
-- Input to change the hero name
+## Hero Detail View
+- Displays selected hero name
+- Displays selected hero id
+- Provides an input field to edit the hero name
+- Changes are reflected immediately
+
+## Navigation
+- The heroes list is the main view
+- The hero detail view is visible when a hero is selected
